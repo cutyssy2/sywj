@@ -1,0 +1,100 @@
+  @media (min-width: 640px) {
+    .container {
+      padding-left: 1.5rem;
+      padding-right: 1.5rem;
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .container {
+      padding-left: 2rem;
+      padding-right: 2rem;
+      max-width: 1280px;
+    }
+  }
+
+  /* 공주님 글래스모피즘 카드 */
+  .princess-card {
+    background: rgba(255, 255, 255, 0.75);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1.5px solid rgba(255, 182, 193, 0.5);
+    border-radius: 1.5rem;
+    box-shadow: 
+      0 8px 32px rgba(233, 30, 140, 0.12),
+      0 2px 8px rgba(255, 182, 193, 0.3),
+      inset 0 1px 0 rgba(255, 255, 255, 0.9);
+  }
+
+  /* 골드 테두리 카드 */
+  .gold-card {
+    background: rgba(255, 255, 255, 0.9);
+    border: 2px solid rgba(255, 215, 0, 0.6);
+    border-radius: 1.5rem;
+    box-shadow: 
+      0 4px 20px rgba(255, 215, 0, 0.2),
+      0 8px 32px rgba(233, 30, 140, 0.1);
+  }
+
+  /* 핑크 그라데이션 버튼 */
+  .btn-princess {
+    background: linear-gradient(135deg, #FF6B9D, #E91E8C);
+    color: white;
+    border: none;
+    border-radius: 9999px;
+    padding: 0.75rem 2.5rem;
+    font-family: 'Gaegu', cursive;
+    font-size: 1.3rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    box-shadow: 
+      0 4px 15px rgba(233, 30, 140, 0.4),
+      0 2px 6px rgba(233, 30, 140, 0.2);
+    transition: all 0.3s ease;
+    cursor: pointer;
+  }
+
+  .btn-princess:hover {
+    transform: translateY(-2px) scale(1.05);
+    box-shadow: 
+      0 8px 25px rgba(233, 30, 140, 0.5),
+      0 4px 10px rgba(233, 30, 140, 0.3);
+  }
+
+  /* 아니요 버튼 */
+  .btn-no {
+    background: rgba(255, 255, 255, 0.8);
+    color: #E91E8C;
+    border: 2px solid rgba(233, 30, 140, 0.3);
+    border-radius: 9999px;
+    padding: 0.75rem 2.5rem;
+    font-family: 'Gaegu', cursive;
+    font-size: 1.3rem;
+    font-weight: 700;
+    transition: all 0.15s ease;
+    cursor: pointer;
+    position: absolute;
+  }
+
+  /* 파티클 애니메이션 */
+  @keyframes float-up {
+    0% { transform: translateY(100vh) rotate(0deg); opacity: 0; }
+    10% { opacity: 1; }
+    90% { opacity: 0.8; }
+    100% { transform: translateY(-100px) rotate(360deg); opacity: 0; }
+  }
+
+  @keyframes float-heart {
+    0% { transform: translateY(0) scale(1) rotate(0deg); opacity: 1; }
+    100% { transform: translateY(-120px) scale(0.3) rotate(20deg); opacity: 0; }
+  }
+
+  @keyframes sparkle {
+    0%, 100% { transform: scale(0) rotate(0deg); opacity: 0; }
+    50% { transform: scale(1) rotate(180deg); opacity: 1; }
+  }
+
+  @keyframes pulse-glow {
+    0%, 100% { box-shadow: 0 4px 15px rgba(233, 30, 140, 0.4); }
+    50% { box-shadow: 0 4px 30px rgba(233, 30, 140, 0.7), 0 0 20px rgba(255, 182, 193, 0.5); }
+  }
